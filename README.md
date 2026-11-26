@@ -9,5 +9,6 @@ Served with GitHub Pages so the Prolific survey can show the images by link.
 - `survey/set_A.json`, `survey/set_B.json`: the 104 pages of each survey (instructions, 3 examples, 100 questions)
 - `survey/split.json`: which question is "Question n" of each set
 - `agent_brief.txt`: instructions for the browser agent that builds the surveys
+- `agent_update.txt`: how to switch an already-built survey to the combined images
 
 No answers or model outputs are in this repository. Temporary: it will be removed after the study.

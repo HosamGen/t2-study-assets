@@ -1,0 +1,101 @@
+# Update for the Chrome agent: switch the built surveys to the combined images
+
+The surveys you built (`T2 human-judge | Set A (100Q)` and, if it exists, `T2 human-judge | Set B (100Q)`) show
+two separate photos per page. The page files now use ONE combined image per question (BEFORE and EDITED with their
+labels drawn in: side by side, or BEFORE above EDITED for wide photos), and the instructions text changed to match.
+Replace all pages of each survey with the new version. The survey itself and any study you filled in stay as they
+are.
+
+## Rules (unchanged)
+
+- Never publish a study, never confirm a payment. If a study using one of these surveys is already **published or
+  active** (not a draft), stop and ask the user before changing that survey.
+- Do not edit question text, instructions or links yourself. If a step fails twice, stop and report the error.
+
+## For each survey (Set A first, then Set B if it exists)
+
+**1. Load it.** Go to the Survey Builder list and open the survey by clicking it in the list (not by URL). Take a
+screenshot to make sure it has loaded and the tab is in front.
+
+**2. Rebuild all pages.** Set `SET`, and use the same `IMG_BASE` and `KEEP_LINKS` as in your first build (if you
+had switched images to raw.githubusercontent or turned the links off, keep that). Run with the JavaScript tool:
+
+```javascript
+await (async () => {
+  const SET = 'A';                                          // 'B' for the second survey
+  const BASE = 'https://hosamgen.github.io/t2-study-assets/';
+  const IMG_BASE = BASE;   // or 'https://raw.githubusercontent.com/HosamGen/t2-study-assets/main/' if you used it before
+  const KEEP_LINKS = true; // false if you turned the links off before
+
+  const vueApp = document.querySelector('#app').__vue_app__;
+  const pinia  = vueApp.config.globalProperties.$pinia;
+  const store  = pinia._s.get('researcher/aiTaskBuilder/aitbCollection');
+  const state  = pinia.state.value['researcher/aiTaskBuilder/aitbCollection'];
+  if (!state.draft?.collectionId || !state.draft?.pages?.length)
+    return 'STOP: store not loaded; open the survey from the Survey Builder list first';
+
+  const data = await (await fetch(`${BASE}survey/set_${SET}.json?nocache=${Date.now()}`)).json();
+  if (data.set !== SET || data.pages.length !== 104) return `STOP: unexpected file ${data.set} ${data.pages.length}`;
+  if (!data.pages[4].items.some(i => i.type === 'image' && i.url.startsWith('pairs/')))
+    return 'STOP: got the old page file (cache); wait 10 minutes and retry';
+
+  const uid = () => 'temp-' + crypto.randomUUID();
+  const pages = data.pages.map((pg, i) => ({
+    id: uid(), order: i + 1,
+    page_items: pg.items
+      .filter(it => KEEP_LINKS || !it.link)
+      .map(({ link, ...it }, j) => {
+        const o = { ...it, id: uid(), order: j + 1 };
+        if (it.type === 'image') o.url = IMG_BASE + it.url;
+        if (it.type === 'rich_text') {
+          o.content = it.content.replaceAll('{BASE}', IMG_BASE);
+          if (!KEEP_LINKS) o.content = o.content
+            .replace(/, or click “Open the photos full size” under the picture/, '');
+        }
+        if (it.type === 'multiple_choice') o.options = it.options.map(l => ({ id: uid(), label: l, value: l }));
+        return o;
+      })
+  }));
+
+  store.$patch(s => { s.draft.pages = pages; });
+  const res = await store.saveCollectionDraft();
+  return JSON.stringify({ set: SET, id: res?.id ?? state.draft?.collectionId,
+                          pages: state.draft.pages.length, saveError: state.saveError });
+})();
+```
+
+Expected: `pages: 104`, `saveError: null`.
+
+**3. Verify after reload.** Go back to the list, open the survey again by clicking it, wait for it to load, then run:
+
+```javascript
+const st = document.querySelector('#app').__vue_app__.config.globalProperties.$pinia
+  .state.value['researcher/aiTaskBuilder/aitbCollection'];
+const pg = st.draft.pages.slice().sort((a, b) => a.order - b.order);
+const mc = p => p.page_items.find(i => i.type === 'multiple_choice')?.description?.slice(0, 50);
+const imgs = pg.flatMap(p => p.page_items).filter(i => i.type === 'image').map(i => i.url);
+JSON.stringify({ pages: pg.length, items: pg.reduce((n, p) => n + p.page_items.length, 0),
+                 images: imgs.length, old_images: imgs.filter(u => !u.includes('/pairs/')).length,
+                 q1: mc(pg[4]), q100: mc(pg[103]) });
+```
+
+Expected: `pages: 104`, `images: 103`, `old_images: 0`, `items: 417` (`314` if `KEEP_LINKS = false`), and
+
+- Set A: `q1` starts `1. Are the tall trees at the far left edge and the`; `q100` starts
+  `100. Are the road along the left edge and the broa`
+- Set B: `q1` starts `1. Compared with the BEFORE, is there a larger con`; `q100` starts
+  `100. Are the two-story row of shops with upper win`
+
+**4. Preview check (screenshots).** Open Preview and screenshot:
+
+1. Page 1: the "What you see" part now says BEFORE on the left and EDITED on the right, or BEFORE on top for wide
+   photos.
+2. Set A: Question 1 (side by side) and Question 2 (stacked). Set B: Question 2 (side by side) and Question 1
+   (stacked). Each page has ONE picture; the labels BEFORE / EDITED are readable, the numbered yellow boxes are
+   visible, Yes/No works, and "Open the photos full size" (if kept) opens the picture in a new tab. Note how big the
+   picture is on screen and whether you must scroll to reach Yes/No.
+
+## Report back
+
+For each set: the outputs of steps 2 and 3, the screenshots, the picture size you saw, and whether a study using the
+survey exists (draft or published). Do not change the study settings. Then wait for the user.
