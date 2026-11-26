@@ -1,0 +1,186 @@
+# Brief for the Chrome agent: build two Prolific surveys (Track 2 human study, Set A and Set B)
+
+You are working in the researcher's own Chrome, logged in to Prolific (app.prolific.com). Your job is to build two
+surveys in **Prolific's Survey Builder** from hosted page files, check them in preview, and fill in (but not publish)
+the two studies. Work on Set A completely first, then repeat for Set B.
+
+## Hard rules
+
+- **Never publish a study, never confirm a payment, never top up funds.** Saving drafts is fine. Stop before any
+  "Publish" / "Confirm" / payment button and tell the user it is ready.
+- Do not edit the question text, the instructions or the image links. They are fixed by the study design. If
+  something looks wrong, report it instead of changing it.
+- Use the store method below to build the pages. Do not build 104 pages by clicking.
+- If a step fails twice, stop and report the exact error. Do not try other approaches that delete or overwrite
+  surveys.
+
+## What gets built (per set)
+
+104 pages, built from `https://hosamgen.github.io/t2-study-assets/survey/set_A.json` (or `set_B.json`):
+
+| Page | Content |
+|---|---|
+| 1 | Instructions + "Which best describes your background?" (single choice) |
+| 2–4 | 3 worked examples: question, BEFORE photo, EDITED photo, correct answer and why, a one-option "Yes, continue" |
+| 5–104 | Question 1–100: "Question k of 100" + question (bold), BEFORE caption + photo, EDITED caption + photo, single choice **Yes / No** whose label repeats the question as "k. ..." |
+
+Question 51 starts with a "You are halfway through" note.
+
+## Step 1: create the empty survey (UI)
+
+1. Go to the Survey Builder list:
+   `https://app.prolific.com/researcher/workspaces/<workspaceId>/survey-builder`. Find the workspace id from the
+   Prolific UI (AI Task Builder / Survey Builder section).
+2. Create a new survey named **`T2 human-judge | Set A (100Q)`** (for Set B: **`T2 human-judge | Set B (100Q)`**).
+3. Add one placeholder item on the first page (e.g. a text block "placeholder") so the survey can be saved. Save.
+4. Go back to the Survey Builder list and **open the survey by clicking it in the list**. Opening it by URL
+   directly gives an empty page and the store stays empty.
+5. Take a screenshot to make sure the page has fully loaded and the tab is in front.
+
+## Step 2: check the store is loaded
+
+Run with the JavaScript tool:
+
+```javascript
+const vueApp = document.querySelector('#app').__vue_app__;
+const pinia  = vueApp.config?.globalProperties?.$pinia;
+const state  = pinia.state.value['researcher/aiTaskBuilder/aitbCollection'];
+JSON.stringify({ id: state.draft?.collectionId, pages: state.draft?.pages?.length });
+```
+
+You need a UUID and `pages >= 1`. If not, repeat Step 1.4.
+
+## Step 3: build and save the pages
+
+Set `SET` to `'A'` (or `'B'` for the second survey) and run:
+
+```javascript
+await (async () => {
+  const SET = 'A';                                          // 'B' for the second survey
+  const BASE = 'https://hosamgen.github.io/t2-study-assets/';
+  const IMG_BASE = BASE;   // fallback if images do not show: 'https://raw.githubusercontent.com/HosamGen/t2-study-assets/main/'
+  const KEEP_LINKS = true; // false removes the "open full size" links (and the sentence about them)
+
+  const vueApp = document.querySelector('#app').__vue_app__;
+  const pinia  = vueApp.config.globalProperties.$pinia;
+  const store  = pinia._s.get('researcher/aiTaskBuilder/aitbCollection');
+  const state  = pinia.state.value['researcher/aiTaskBuilder/aitbCollection'];
+  if (!state.draft?.collectionId || !state.draft?.pages?.length)
+    return 'STOP: store not loaded; open the survey from the Survey Builder list first';
+
+  const data = await (await fetch(`${BASE}survey/set_${SET}.json?nocache=${Date.now()}`)).json();
+  if (data.set !== SET || data.pages.length !== 104) return `STOP: unexpected file ${data.set} ${data.pages.length}`;
+
+  const uid = () => 'temp-' + crypto.randomUUID();
+  const pages = data.pages.map((pg, i) => ({
+    id: uid(), order: i + 1,
+    page_items: pg.items.map((it, j) => {
+      const o = { ...it, id: uid(), order: j + 1 };
+      if (it.type === 'image') o.url = IMG_BASE + it.url;
+      if (it.type === 'rich_text') {
+        o.content = it.content.replaceAll('{BASE}', IMG_BASE);
+        if (!KEEP_LINKS) o.content = o.content
+          .replace(/ · <a [^>]*>open full size<\/a>/g, '')
+          .replace(/, or click “open full size” next to a photo/, '');
+      }
+      if (it.type === 'multiple_choice') o.options = it.options.map(l => ({ id: uid(), label: l, value: l }));
+      return o;
+    })
+  }));
+
+  store.$patch(s => { s.draft.pages = pages; });
+  const res = await store.saveCollectionDraft();
+  return JSON.stringify({ set: SET, id: res?.id ?? state.draft?.collectionId,
+                          pages: state.draft.pages.length, saveError: state.saveError });
+})();
+```
+
+Expected: `pages: 104`, `saveError: null`. Use only `saveCollectionDraft()`; `updateCollection` returns 404.
+
+## Step 4: verify after reload
+
+Go back to the Survey Builder list, open the survey again by clicking it, wait for it to load, then run:
+
+```javascript
+const st = document.querySelector('#app').__vue_app__.config.globalProperties.$pinia
+  .state.value['researcher/aiTaskBuilder/aitbCollection'];
+const pg = st.draft.pages.slice().sort((a, b) => a.order - b.order);
+const mc = p => p.page_items.find(i => i.type === 'multiple_choice')?.description?.slice(0, 50);
+JSON.stringify({ pages: pg.length, items: pg.reduce((n, p) => n + p.page_items.length, 0),
+                 q1: mc(pg[4]), q100: mc(pg[103]),
+                 images: pg.flatMap(p => p.page_items).filter(i => i.type === 'image').length });
+```
+
+Expected (both sets): `pages: 104`, `items: 623`, `images: 206`, and
+
+- Set A: `q1` starts `1. Are the tall trees at the far left edge and the`; `q100` starts
+  `100. Are the road along the left edge and the broa`
+- Set B: `q1` starts `1. Compared with the BEFORE, is there a larger con`; `q100` starts
+  `100. Are the two-story row of shops with upper win`
+
+## Step 5: preview check (screenshots)
+
+Open the survey **Preview** and screenshot:
+
+1. Page 1: headings and lists of the instructions show properly; the background question works.
+2. Example 1 (page 2): both photos show; click "open full size" once and check it opens the photo in a new tab.
+3. Question 1 (page 5): both photos show, BEFORE above EDITED; Yes/No can be selected (only one at a time).
+   Note how wide the photos are on screen (roughly, in pixels or as a share of the window).
+4. Question 51: the "halfway" note is at the top.
+
+Fixes, only if needed: if the photos do not show, rerun Step 3 with `IMG_BASE` set to the raw.githubusercontent
+fallback. If the "open full size" links are not clickable or show as raw text, rerun Step 3 with
+`KEEP_LINKS = false`. Rerunning Step 3 replaces all pages, so this is safe. Repeat Steps 4 and 5 after a rerun.
+
+## Step 6: fill in the study (do NOT publish)
+
+From the survey, use "Save & set up study" (or create a new study and pick this survey as its data collection).
+Fill in:
+
+| Field | Set A | Set B |
+|---|---|---|
+| Study name (public) | Check edited photos of streets and public spaces (yes/no questions), Set A | Check edited photos of streets and public spaces (yes/no questions), Set B |
+| Internal name | T2 human-judge agreement \| Set A \| 100Q \| 2026-11 | T2 human-judge agreement \| Set B \| 100Q \| 2026-11 |
+| Data collection | Survey `T2 human-judge \| Set A (100Q)` | Survey `T2 human-judge \| Set B (100Q)` |
+| Places | **1** (a pilot; the user raises it to 5 later) | **5** |
+| Estimated completion time | 30 minutes | 30 minutes |
+| Reward | £5.50 (ask the user if Prolific shows a warning) | £5.50 |
+| Devices | Desktop only | Desktop only |
+| Screeners | Approval rate 98–100; Fluent languages: English | same |
+| Approval | Manual review | Manual review |
+
+Do not exclude Set A participants from Set B; the same person may take both.
+
+**Description** (both sets; the first line names the set):
+
+> This is Set A of two similar studies (Set A and Set B) with different photos; you may take both.
+>
+> In this study you will look at pairs of photos of real streets, squares and buildings. The first photo (BEFORE)
+> shows the place as it is. The second (EDITED) is a computer-edited version that should show a planned change, such
+> as a new crossing, trees, a cycle lane or a renovated facade. For each pair you answer one short Yes/No question
+> about what you can see, for example "Is there a row of bollards inside box 2?" or "Is the area inside box 3 still
+> the same as in the BEFORE photo?".
+>
+> There are 100 questions. Most take 10–20 seconds, and the whole study takes about 30 minutes. Clear instructions
+> and 3 worked examples are shown before you start.
+>
+> Requirements:
+> - A desktop or laptop with a reasonably large screen (you need to see the photos in detail). Phones and tablets are
+>   not supported.
+> - Good English reading.
+> - Please complete the study in one sitting with the tab open; short pauses are fine.
+> - Answer on your own, using only the photos. Do not use AI tools, search engines or maps.
+>
+> Some questions have known answers and are used to check that answers are given with care. Your answers are used
+> only for research on how well automatic systems judge edited images. No personal information is collected beyond
+> your Prolific ID.
+
+(For Set B, replace "Set A" with "Set B" in the first line.)
+
+Stop at the final review / publish screen and report.
+
+## Report back to the user
+
+For each set: the survey id, the Step 3 and Step 4 outputs, the preview screenshots, the photo width you saw, any
+fix you applied (`IMG_BASE`, `KEEP_LINKS`), and the study fields you could not set exactly as listed (with what
+Prolific offered instead). Then wait. The user publishes.
