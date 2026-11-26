@@ -4,6 +4,9 @@ You are working in the researcher's own Chrome, logged in to Prolific (app.proli
 surveys in **Prolific's Survey Builder** from hosted page files, check them in preview, and fill in (but not publish)
 the two studies. Work on Set A completely first, then repeat for Set B.
 
+If you already built a survey from an earlier version of this brief (two separate photos per page), open it as in
+Step 1.4 and rerun Steps 3–5: Step 3 replaces all pages.
+
 ## Hard rules
 
 - **Never publish a study, never confirm a payment, never top up funds.** Saving drafts is fine. Stop before any
@@ -21,8 +24,11 @@ the two studies. Work on Set A completely first, then repeat for Set B.
 | Page | Content |
 |---|---|
 | 1 | Instructions + "Which best describes your background?" (single choice) |
-| 2–4 | 3 worked examples: question, BEFORE photo, EDITED photo, correct answer and why, a one-option "Yes, continue" |
-| 5–104 | Question 1–100: "Question k of 100" + question (bold), BEFORE caption + photo, EDITED caption + photo, single choice **Yes / No** whose label repeats the question as "k. ..." |
+| 2–4 | 3 worked examples: question, one combined photo, "Open the photos full size" link, correct answer and why, a one-option "Yes, continue" |
+| 5–104 | Question 1–100: "Question k of 100" + question (bold), one combined photo, "Open the photos full size" link, single choice **Yes / No** whose label repeats the question as "k. ..." |
+
+Each combined photo is ONE image file with the BEFORE and EDITED photos and their labels already drawn in: side by
+side for normal photos, BEFORE above EDITED for wide panoramas. Do not add captions or other images.
 
 Question 51 starts with a "You are halfway through" note.
 
@@ -59,7 +65,7 @@ await (async () => {
   const SET = 'A';                                          // 'B' for the second survey
   const BASE = 'https://hosamgen.github.io/t2-study-assets/';
   const IMG_BASE = BASE;   // fallback if images do not show: 'https://raw.githubusercontent.com/HosamGen/t2-study-assets/main/'
-  const KEEP_LINKS = true; // false removes the "open full size" links (and the sentence about them)
+  const KEEP_LINKS = true; // false removes the "Open the photos full size" links (and the sentence about them)
 
   const vueApp = document.querySelector('#app').__vue_app__;
   const pinia  = vueApp.config.globalProperties.$pinia;
@@ -74,18 +80,19 @@ await (async () => {
   const uid = () => 'temp-' + crypto.randomUUID();
   const pages = data.pages.map((pg, i) => ({
     id: uid(), order: i + 1,
-    page_items: pg.items.map((it, j) => {
-      const o = { ...it, id: uid(), order: j + 1 };
-      if (it.type === 'image') o.url = IMG_BASE + it.url;
-      if (it.type === 'rich_text') {
-        o.content = it.content.replaceAll('{BASE}', IMG_BASE);
-        if (!KEEP_LINKS) o.content = o.content
-          .replace(/ · <a [^>]*>open full size<\/a>/g, '')
-          .replace(/, or click “open full size” next to a photo/, '');
-      }
-      if (it.type === 'multiple_choice') o.options = it.options.map(l => ({ id: uid(), label: l, value: l }));
-      return o;
-    })
+    page_items: pg.items
+      .filter(it => KEEP_LINKS || !it.link)
+      .map(({ link, ...it }, j) => {
+        const o = { ...it, id: uid(), order: j + 1 };
+        if (it.type === 'image') o.url = IMG_BASE + it.url;
+        if (it.type === 'rich_text') {
+          o.content = it.content.replaceAll('{BASE}', IMG_BASE);
+          if (!KEEP_LINKS) o.content = o.content
+            .replace(/, or click “Open the photos full size” under the picture/, '');
+        }
+        if (it.type === 'multiple_choice') o.options = it.options.map(l => ({ id: uid(), label: l, value: l }));
+        return o;
+      })
   }));
 
   store.$patch(s => { s.draft.pages = pages; });
@@ -111,7 +118,7 @@ JSON.stringify({ pages: pg.length, items: pg.reduce((n, p) => n + p.page_items.l
                  images: pg.flatMap(p => p.page_items).filter(i => i.type === 'image').length });
 ```
 
-Expected (both sets): `pages: 104`, `items: 623`, `images: 206`, and
+Expected (both sets): `pages: 104`, `images: 103`, `items: 417` (`314` if you rebuilt with `KEEP_LINKS = false`), and
 
 - Set A: `q1` starts `1. Are the tall trees at the far left edge and the`; `q100` starts
   `100. Are the road along the left edge and the broa`
@@ -123,13 +130,16 @@ Expected (both sets): `pages: 104`, `items: 623`, `images: 206`, and
 Open the survey **Preview** and screenshot:
 
 1. Page 1: headings and lists of the instructions show properly; the background question works.
-2. Example 1 (page 2): both photos show; click "open full size" once and check it opens the photo in a new tab.
-3. Question 1 (page 5): both photos show, BEFORE above EDITED; Yes/No can be selected (only one at a time).
-   Note how wide the photos are on screen (roughly, in pixels or as a share of the window).
+2. Example 1 (page 2): the combined photo shows; click "Open the photos full size" once and check it opens the
+   picture in a new tab.
+3. A side-by-side question and a stacked question: Set A Question 1 (side by side) and Question 2 (stacked);
+   Set B Question 2 (side by side) and Question 1 (stacked). The labels BEFORE and EDITED are readable, the numbered
+   yellow boxes are visible, and Yes/No can be selected (only one at a time). Note how big the picture is on screen
+   (roughly, in pixels or as a share of the window) and whether the page needs scrolling to reach Yes/No.
 4. Question 51: the "halfway" note is at the top.
 
 Fixes, only if needed: if the photos do not show, rerun Step 3 with `IMG_BASE` set to the raw.githubusercontent
-fallback. If the "open full size" links are not clickable or show as raw text, rerun Step 3 with
+fallback. If the "Open the photos full size" links are not clickable or show as raw text, rerun Step 3 with
 `KEEP_LINKS = false`. Rerunning Step 3 replaces all pages, so this is safe. Repeat Steps 4 and 5 after a rerun.
 
 ## Step 6: fill in the study (do NOT publish)

@@ -8,7 +8,7 @@
    "items": [
     {
      "type": "rich_text",
-     "content": "<h2>Instructions</h2><p>Thank you for taking part. You will answer 100 short yes/no questions about photos of real places. It takes about 25–30 minutes. Please do it in one sitting; short pauses are fine.</p><h3>What you see</h3><p>Each page shows two photos and one question.</p><ul><li><p><strong>BEFORE</strong> (top): a photo of a real place.</p></li><li><p><strong>EDITED</strong> (below it): a version of the same photo that should show the same place <strong>after a planned change</strong>, for example a new crossing, trees, a cycle lane, a renovated facade. The change may be done well, badly, or not at all: that is what the questions check.</p></li><li><p><strong>Numbered yellow boxes</strong> may be drawn on both photos, at the same positions. When a question names a box (“Box 2: ...”), it is about the area inside that box.</p></li></ul><h3>How to answer</h3><ol><li><p>Read the question, then look at the <strong>EDITED</strong> photo. Compare it with the <strong>BEFORE</strong> photo when the question asks for a comparison (“Compared with the BEFORE, ...”, “still”, “unchanged”, “kept”).</p></li><li><p>Answer <strong>Yes</strong> only if what the question asks for is clearly visible in the EDITED photo.</p></li><li><p>Answer <strong>No</strong> when it is <strong>absent, unclear, or only partly there</strong>. If a question has several parts (“a raised crossing <em>and</em> white markings”), every part must be there for a Yes.</p></li><li><p><strong>Ignore image quality</strong>, style and small artefacts (blur, slightly odd textures) unless the question is about them.</p></li><li><p>Two kinds of questions appear, mixed together: questions about a requested change (“Is there a raised crossing table painted yellow?”) and questions about whether the rest of the place was kept or new elements are placed sensibly (“Is the area inside box 2 still the same as in the BEFORE photo, with no physical change?”). Answer both kinds with the same rules.</p></li><li><p>If a question itself seems wrong or impossible to answer from the photos, still give your best Yes or No.</p></li></ol><p>These are exactly the rules the automatic judges were given; please do not add rules of your own.</p><h3>Rules</h3><ul><li><p>Use only the two photos and the question. Do not search the web or maps, do not use AI tools, and do not discuss the questions with anyone.</p></li><li><p>Go at a steady pace: most questions take 10–20 seconds. When a detail is small, zoom in with <strong>Ctrl and +</strong> (<strong>Cmd and +</strong> on a Mac), or click “open full size” next to a photo.</p></li><li><p>Answer each question once and move on; please do not go back to change answers.</p></li><li><p>There are no trick questions and no target number of Yes or No answers. A few questions have known answers and are used to check that answers are given with care.</p></li></ul><p>Next come 3 worked examples (not scored), then the questions.</p>"
+     "content": "<h2>Instructions</h2><p>Thank you for taking part. You will answer 100 short yes/no questions about photos of real places. It takes about 25–30 minutes. Please do it in one sitting; short pauses are fine.</p><h3>What you see</h3><p>Each page shows one question and one picture with two labelled photos: BEFORE on the left and EDITED on the right, or, for wide photos, BEFORE on top and EDITED below.</p><ul><li><p><strong>BEFORE</strong>: a photo of a real place.</p></li><li><p><strong>EDITED</strong>: a version of the same photo that should show the same place <strong>after a planned change</strong>, for example a new crossing, trees, a cycle lane, a renovated facade. The change may be done well, badly, or not at all: that is what the questions check.</p></li><li><p><strong>Numbered yellow boxes</strong> may be drawn on both photos, at the same positions. When a question names a box (“Box 2: ...”), it is about the area inside that box.</p></li></ul><h3>How to answer</h3><ol><li><p>Read the question, then look at the <strong>EDITED</strong> photo. Compare it with the <strong>BEFORE</strong> photo when the question asks for a comparison (“Compared with the BEFORE, ...”, “still”, “unchanged”, “kept”).</p></li><li><p>Answer <strong>Yes</strong> only if what the question asks for is clearly visible in the EDITED photo.</p></li><li><p>Answer <strong>No</strong> when it is <strong>absent, unclear, or only partly there</strong>. If a question has several parts (“a raised crossing <em>and</em> white markings”), every part must be there for a Yes.</p></li><li><p><strong>Ignore image quality</strong>, style and small artefacts (blur, slightly odd textures) unless the question is about them.</p></li><li><p>Two kinds of questions appear, mixed together: questions about a requested change (“Is there a raised crossing table painted yellow?”) and questions about whether the rest of the place was kept or new elements are placed sensibly (“Is the area inside box 2 still the same as in the BEFORE photo, with no physical change?”). Answer both kinds with the same rules.</p></li><li><p>If a question itself seems wrong or impossible to answer from the photos, still give your best Yes or No.</p></li></ol><p>These are exactly the rules the automatic judges were given; please do not add rules of your own.</p><h3>Rules</h3><ul><li><p>Use only the two photos and the question. Do not search the web or maps, do not use AI tools, and do not discuss the questions with anyone.</p></li><li><p>Go at a steady pace: most questions take 10–20 seconds. When a detail is small, zoom in with <strong>Ctrl and +</strong> (<strong>Cmd and +</strong> on a Mac), or click “Open the photos full size” under the picture.</p></li><li><p>Answer each question once and move on; please do not go back to change answers.</p></li><li><p>There are no trick questions and no target number of Yes or No answers. A few questions have known answers and are used to check that answers are given with care.</p></li></ul><p>Next come 3 worked examples (not scored), then the questions.</p>"
     },
     {
      "type": "multiple_choice",
@@ -29,22 +29,14 @@
      "content": "<p><strong>Example 1 of 3 (not scored)</strong></p><p><strong>Box 1: Does the canopy have a red fascia edged by thin white stripes and marked with white ice-cream, ordering and pickup labels?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}examples/images/ex1_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "examples/images/ex1_before.jpg",
-     "alt_text": "Before photo, example 1"
+     "url": "examples/pairs/ex1.jpg",
+     "alt_text": "BEFORE and EDITED photos, example 1"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}examples/images/ex1_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "examples/images/ex1_edited.jpg",
-     "alt_text": "Edited photo, example 1"
+     "link": true,
+     "content": "<p><a href=\"{BASE}examples/pairs/ex1.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "rich_text",
@@ -67,22 +59,14 @@
      "content": "<p><strong>Example 2 of 3 (not scored)</strong></p><p><strong>Compared with the BEFORE, has a usable pedestrian resting place been added, such as benches, seating walls, or tables with seats?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}examples/images/ex2_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "examples/images/ex2_before.jpg",
-     "alt_text": "Before photo, example 2"
+     "url": "examples/pairs/ex2.jpg",
+     "alt_text": "BEFORE and EDITED photos, example 2"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}examples/images/ex2_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "examples/images/ex2_edited.jpg",
-     "alt_text": "Edited photo, example 2"
+     "link": true,
+     "content": "<p><a href=\"{BASE}examples/pairs/ex2.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "rich_text",
@@ -105,22 +89,14 @@
      "content": "<p><strong>Example 3 of 3 (not scored)</strong></p><p><strong>Is the area inside box 5 (the bicycle stand) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}examples/images/ex3_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "examples/images/ex3_before.jpg",
-     "alt_text": "Before photo, example 3"
+     "url": "examples/pairs/ex3.jpg",
+     "alt_text": "BEFORE and EDITED photos, example 3"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}examples/images/ex3_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "examples/images/ex3_edited.jpg",
-     "alt_text": "Edited photo, example 3"
+     "link": true,
+     "content": "<p><a href=\"{BASE}examples/pairs/ex3.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "rich_text",
@@ -143,22 +119,14 @@
      "content": "<p><strong>Question 1 of 100</strong></p><p><strong>Compared with the BEFORE, is there a larger continuous walkable surface without parked cars occupying it, such as an expanded pavement, pedestrian square, or car-free path?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h003_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h003_before.jpg",
-     "alt_text": "Before photo, question 1"
+     "url": "pairs/h003.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 1"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h003_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h003_edited.jpg",
-     "alt_text": "Edited photo, question 1"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h003.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -178,22 +146,14 @@
      "content": "<p><strong>Question 2 of 100</strong></p><p><strong>Is the area inside box 7 (the centerline marking) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h005_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h005_before.jpg",
-     "alt_text": "Before photo, question 2"
+     "url": "pairs/h005.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 2"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h005_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h005_edited.jpg",
-     "alt_text": "Edited photo, question 2"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h005.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -213,22 +173,14 @@
      "content": "<p><strong>Question 3 of 100</strong></p><p><strong>Box 1: Are several slim young trees planted in square pits within the paved plaza?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h007_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h007_before.jpg",
-     "alt_text": "Before photo, question 3"
+     "url": "pairs/h007.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 3"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h007_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h007_edited.jpg",
-     "alt_text": "Edited photo, question 3"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h007.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -248,22 +200,14 @@
      "content": "<p><strong>Question 4 of 100</strong></p><p><strong>Is the area inside box 3 (the entrance guardrail) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h011_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h011_before.jpg",
-     "alt_text": "Before photo, question 4"
+     "url": "pairs/h011.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 4"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h011_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h011_edited.jpg",
-     "alt_text": "Edited photo, question 4"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h011.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -283,22 +227,14 @@
      "content": "<p><strong>Question 5 of 100</strong></p><p><strong>Box 1: Does the foreground shelter have transparent panels crossed by a thin horizontal red stripe?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h013_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h013_before.jpg",
-     "alt_text": "Before photo, question 5"
+     "url": "pairs/h013.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 5"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h013_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h013_edited.jpg",
-     "alt_text": "Edited photo, question 5"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h013.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -318,22 +254,14 @@
      "content": "<p><strong>Question 6 of 100</strong></p><p><strong>Does the new seating area leave a clear pedestrian through-route alongside it, rather than occupying the full street width?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h016_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h016_before.jpg",
-     "alt_text": "Before photo, question 6"
+     "url": "pairs/h016.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 6"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h016_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h016_edited.jpg",
-     "alt_text": "Edited photo, question 6"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h016.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -353,22 +281,14 @@
      "content": "<p><strong>Question 7 of 100</strong></p><p><strong>Compared with the BEFORE, does the crossing access lead into a walkable area without a new fixed obstacle blocking the route?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h019_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h019_before.jpg",
-     "alt_text": "Before photo, question 7"
+     "url": "pairs/h019.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 7"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h019_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h019_edited.jpg",
-     "alt_text": "Edited photo, question 7"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h019.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -388,22 +308,14 @@
      "content": "<p><strong>Question 8 of 100</strong></p><p><strong>Is the area inside box 1 (the retained south boundary wall) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h020_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h020_before.jpg",
-     "alt_text": "Before photo, question 8"
+     "url": "pairs/h020.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 8"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h020_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h020_edited.jpg",
-     "alt_text": "Edited photo, question 8"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h020.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -423,22 +335,14 @@
      "content": "<p><strong>Question 9 of 100</strong></p><p><strong>Box 1: Does the left restaurant frontage now have outdoor café tables and chairs beneath pale umbrellas?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h023_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h023_before.jpg",
-     "alt_text": "Before photo, question 9"
+     "url": "pairs/h023.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 9"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h023_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h023_edited.jpg",
-     "alt_text": "Edited photo, question 9"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h023.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -458,22 +362,14 @@
      "content": "<p><strong>Question 10 of 100</strong></p><p><strong>Is the area inside box 6 (the shrine steps) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h024_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h024_before.jpg",
-     "alt_text": "Before photo, question 10"
+     "url": "pairs/h024.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 10"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h024_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h024_edited.jpg",
-     "alt_text": "Edited photo, question 10"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h024.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -493,22 +389,14 @@
      "content": "<p><strong>Question 11 of 100</strong></p><p><strong>Is the area inside box 5 (the left second tree) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h027_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h027_before.jpg",
-     "alt_text": "Before photo, question 11"
+     "url": "pairs/h027.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 11"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h027_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h027_edited.jpg",
-     "alt_text": "Edited photo, question 11"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h027.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -528,22 +416,14 @@
      "content": "<p><strong>Question 12 of 100</strong></p><p><strong>Is the area inside box 6 (the brick road paving) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h028_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h028_before.jpg",
-     "alt_text": "Before photo, question 12"
+     "url": "pairs/h028.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 12"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h028_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h028_edited.jpg",
-     "alt_text": "Edited photo, question 12"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h028.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -563,22 +443,14 @@
      "content": "<p><strong>Question 13 of 100</strong></p><p><strong>Box 2: Are the parked cars in the centre-right side-street roadway area, where the planters now stand, gone?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h030_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h030_before.jpg",
-     "alt_text": "Before photo, question 13"
+     "url": "pairs/h030.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 13"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h030_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h030_edited.jpg",
-     "alt_text": "Edited photo, question 13"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h030.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -598,22 +470,14 @@
      "content": "<p><strong>Question 14 of 100</strong></p><p><strong>Compared with the BEFORE, are seating, planting, and other additions kept clear of the main pedestrian route and station or shop entrances?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h032_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h032_before.jpg",
-     "alt_text": "Before photo, question 14"
+     "url": "pairs/h032.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 14"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h032_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h032_edited.jpg",
-     "alt_text": "Edited photo, question 14"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h032.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -633,22 +497,14 @@
      "content": "<p><strong>Question 15 of 100</strong></p><p><strong>Box 4: Are several U-shaped cycle racks installed in the middle-left paved frontage?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h033_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h033_before.jpg",
-     "alt_text": "Before photo, question 15"
+     "url": "pairs/h033.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 15"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h033_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h033_edited.jpg",
-     "alt_text": "Edited photo, question 15"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h033.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -668,22 +524,14 @@
      "content": "<p><strong>Question 16 of 100</strong></p><p><strong>Is the area inside box 8 (the existing right trees) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h035_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h035_before.jpg",
-     "alt_text": "Before photo, question 16"
+     "url": "pairs/h035.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 16"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h035_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h035_edited.jpg",
-     "alt_text": "Edited photo, question 16"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h035.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -703,22 +551,14 @@
      "content": "<p><strong>Question 17 of 100</strong></p><p><strong>Is the area inside box 1 (the church front) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h036_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h036_before.jpg",
-     "alt_text": "Before photo, question 17"
+     "url": "pairs/h036.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 17"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h036_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h036_edited.jpg",
-     "alt_text": "Edited photo, question 17"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h036.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -738,22 +578,14 @@
      "content": "<p><strong>Question 18 of 100</strong></p><p><strong>Box 1: Does the red house facade around the yellow door on the right carry a large, colorful mural?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h038_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h038_before.jpg",
-     "alt_text": "Before photo, question 18"
+     "url": "pairs/h038.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 18"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h038_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h038_edited.jpg",
-     "alt_text": "Edited photo, question 18"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h038.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -773,22 +605,14 @@
      "content": "<p><strong>Question 19 of 100</strong></p><p><strong>Compared with the BEFORE, does the design provide safer conditions for walking and cycling through continuous unobstructed footways and a traffic-calmed vehicle route or a separated cycling route?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h039_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h039_before.jpg",
-     "alt_text": "Before photo, question 19"
+     "url": "pairs/h039.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 19"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h039_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h039_edited.jpg",
-     "alt_text": "Edited photo, question 19"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h039.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -808,22 +632,14 @@
      "content": "<p><strong>Question 20 of 100</strong></p><p><strong>Is the area inside box 10 (the trees right) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h044_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h044_before.jpg",
-     "alt_text": "Before photo, question 20"
+     "url": "pairs/h044.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 20"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h044_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h044_edited.jpg",
-     "alt_text": "Edited photo, question 20"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h044.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -843,22 +659,14 @@
      "content": "<p><strong>Question 21 of 100</strong></p><p><strong>Box 2: Are the tree stump, low pale concrete benches or planters, and tall gray pole at the former park edge gone?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h045_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h045_before.jpg",
-     "alt_text": "Before photo, question 21"
+     "url": "pairs/h045.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 21"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h045_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h045_edited.jpg",
-     "alt_text": "Edited photo, question 21"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h045.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -878,22 +686,14 @@
      "content": "<p><strong>Question 22 of 100</strong></p><p><strong>Box 1: Does the new shelter have a slender silver-grey metal frame and a flat pale slatted canopy?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h046_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h046_before.jpg",
-     "alt_text": "Before photo, question 22"
+     "url": "pairs/h046.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 22"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h046_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h046_edited.jpg",
-     "alt_text": "Edited photo, question 22"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h046.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -913,22 +713,14 @@
      "content": "<p><strong>Question 23 of 100</strong></p><p><strong>Compared with the BEFORE, are pedestrians better separated from moving traffic by a kerb, buffer, railing, or comparable protected route?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h047_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h047_before.jpg",
-     "alt_text": "Before photo, question 23"
+     "url": "pairs/h047.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 23"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h047_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h047_edited.jpg",
-     "alt_text": "Edited photo, question 23"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h047.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -948,22 +740,14 @@
      "content": "<p><strong>Question 24 of 100</strong></p><p><strong>Are the large brick church at the right and the multi-storey brick shop building at the left retained from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h048_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h048_before.jpg",
-     "alt_text": "Before photo, question 24"
+     "url": "pairs/h048.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 24"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h048_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h048_edited.jpg",
-     "alt_text": "Edited photo, question 24"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h048.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -983,22 +767,14 @@
      "content": "<p><strong>Question 25 of 100</strong></p><p><strong>Compared with the BEFORE, does the western boulevard gain visible new greenery, such as rows of young trees, planted beds, or other planting?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h050_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h050_before.jpg",
-     "alt_text": "Before photo, question 25"
+     "url": "pairs/h050.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 25"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h050_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h050_edited.jpg",
-     "alt_text": "Edited photo, question 25"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h050.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1018,22 +794,14 @@
      "content": "<p><strong>Question 26 of 100</strong></p><p><strong>Are the yellow gabled apartment buildings on the left and the darker multi-storey apartments on the right still present, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h051_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h051_before.jpg",
-     "alt_text": "Before photo, question 26"
+     "url": "pairs/h051.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 26"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h051_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h051_edited.jpg",
-     "alt_text": "Edited photo, question 26"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h051.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1053,22 +821,14 @@
      "content": "<p><strong>Question 27 of 100</strong></p><p><strong>Is the area inside box 1 (the left ground window) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h052_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h052_before.jpg",
-     "alt_text": "Before photo, question 27"
+     "url": "pairs/h052.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 27"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h052_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h052_edited.jpg",
-     "alt_text": "Edited photo, question 27"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h052.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1088,22 +848,14 @@
      "content": "<p><strong>Question 28 of 100</strong></p><p><strong>Are any new pedestrian crossing features positioned to provide a plausible route across the street rather than ending in a vehicle-only space?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h056_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h056_before.jpg",
-     "alt_text": "Before photo, question 28"
+     "url": "pairs/h056.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 28"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h056_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h056_edited.jpg",
-     "alt_text": "Edited photo, question 28"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h056.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1123,22 +875,14 @@
      "content": "<p><strong>Question 29 of 100</strong></p><p><strong>Box 1: Are the parked cars on the asphalt forecourt beside the restaurant frontage, including the red hatchback, gone?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h057_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h057_before.jpg",
-     "alt_text": "Before photo, question 29"
+     "url": "pairs/h057.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 29"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h057_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h057_edited.jpg",
-     "alt_text": "Edited photo, question 29"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h057.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1158,22 +902,14 @@
      "content": "<p><strong>Question 30 of 100</strong></p><p><strong>Box 1: Does a broad pale stone-paved junction now surround the planting bed?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h060_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h060_before.jpg",
-     "alt_text": "Before photo, question 30"
+     "url": "pairs/h060.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 30"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h060_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h060_edited.jpg",
-     "alt_text": "Edited photo, question 30"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h060.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1193,22 +929,14 @@
      "content": "<p><strong>Question 31 of 100</strong></p><p><strong>Is the area inside box 1 (the open concrete pad) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h064_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h064_before.jpg",
-     "alt_text": "Before photo, question 31"
+     "url": "pairs/h064.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 31"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h064_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h064_edited.jpg",
-     "alt_text": "Edited photo, question 31"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h064.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1228,22 +956,14 @@
      "content": "<p><strong>Question 32 of 100</strong></p><p><strong>Compared with the BEFORE, is there a physical street design change that moderates vehicle speeds, such as curb extensions, a narrower roadway, tight turning radii, or pedestrian-priority crossings?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h065_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h065_before.jpg",
-     "alt_text": "Before photo, question 32"
+     "url": "pairs/h065.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 32"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h065_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h065_edited.jpg",
-     "alt_text": "Edited photo, question 32"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h065.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1263,22 +983,14 @@
      "content": "<p><strong>Question 33 of 100</strong></p><p><strong>Is the area inside box 7 (the left tree) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h067_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h067_before.jpg",
-     "alt_text": "Before photo, question 33"
+     "url": "pairs/h067.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 33"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h067_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h067_edited.jpg",
-     "alt_text": "Edited photo, question 33"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h067.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1298,22 +1010,14 @@
      "content": "<p><strong>Question 34 of 100</strong></p><p><strong>Compared with the BEFORE, is the public streetscape visibly more attractive through improvements such as planted areas, street trees, landscaped refuges or pedestrian-friendly surfacing?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h068_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h068_before.jpg",
-     "alt_text": "Before photo, question 34"
+     "url": "pairs/h068.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 34"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h068_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h068_edited.jpg",
-     "alt_text": "Edited photo, question 34"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h068.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1333,22 +1037,14 @@
      "content": "<p><strong>Question 35 of 100</strong></p><p><strong>Are the cable-stayed bridge at the left and the distant high-rise skyline still there, unchanged, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h074_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h074_before.jpg",
-     "alt_text": "Before photo, question 35"
+     "url": "pairs/h074.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 35"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h074_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h074_edited.jpg",
-     "alt_text": "Edited photo, question 35"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h074.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1368,22 +1064,14 @@
      "content": "<p><strong>Question 36 of 100</strong></p><p><strong>Compared with the BEFORE, do any added pedestrian or cycling features leave road lanes and building access unobstructed?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h077_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h077_before.jpg",
-     "alt_text": "Before photo, question 36"
+     "url": "pairs/h077.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 36"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h077_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h077_edited.jpg",
-     "alt_text": "Edited photo, question 36"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h077.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1403,22 +1091,14 @@
      "content": "<p><strong>Question 37 of 100</strong></p><p><strong>Is the area inside box 7 (the junction roadside tree) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h078_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h078_before.jpg",
-     "alt_text": "Before photo, question 37"
+     "url": "pairs/h078.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 37"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h078_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h078_edited.jpg",
-     "alt_text": "Edited photo, question 37"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h078.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1438,22 +1118,14 @@
      "content": "<p><strong>Question 38 of 100</strong></p><p><strong>Box 1: Does the new paving continue level across the former right-side kerb line and into the adjoining footway, with no distinct raised kerb?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h079_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h079_before.jpg",
-     "alt_text": "Before photo, question 38"
+     "url": "pairs/h079.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 38"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h079_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h079_edited.jpg",
-     "alt_text": "Edited photo, question 38"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h079.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1473,22 +1145,14 @@
      "content": "<p><strong>Question 39 of 100</strong></p><p><strong>Compared with the BEFORE, is there a visible improvement to movement on foot or by bicycle, such as a clearly marked crossing, a connected paved path, or a dedicated active-travel route?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h081_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h081_before.jpg",
-     "alt_text": "Before photo, question 39"
+     "url": "pairs/h081.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 39"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h081_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h081_edited.jpg",
-     "alt_text": "Edited photo, question 39"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h081.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1508,22 +1172,14 @@
      "content": "<p><strong>Question 40 of 100</strong></p><p><strong>Compared with the BEFORE, is pedestrian movement through the intersection more visibly protected or prioritised, for example by crossing bands, traffic calming, a pedestrian refuge or a separated walking area?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h083_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h083_before.jpg",
-     "alt_text": "Before photo, question 40"
+     "url": "pairs/h083.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 40"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h083_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h083_edited.jpg",
-     "alt_text": "Edited photo, question 40"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h083.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1543,22 +1199,14 @@
      "content": "<p><strong>Question 41 of 100</strong></p><p><strong>Compared with the BEFORE, are any new gathering and activity areas kept clear of active vehicle lanes and building entrances?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h084_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h084_before.jpg",
-     "alt_text": "Before photo, question 41"
+     "url": "pairs/h084.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 41"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h084_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h084_edited.jpg",
-     "alt_text": "Edited photo, question 41"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h084.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1578,22 +1226,14 @@
      "content": "<p><strong>Question 42 of 100</strong></p><p><strong>Is the area inside box 1 (the shore shelter) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h086_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h086_before.jpg",
-     "alt_text": "Before photo, question 42"
+     "url": "pairs/h086.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 42"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h086_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h086_edited.jpg",
-     "alt_text": "Edited photo, question 42"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h086.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1613,22 +1253,14 @@
      "content": "<p><strong>Question 43 of 100</strong></p><p><strong>Is the area inside box 4 (the central pine trunk) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h087_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h087_before.jpg",
-     "alt_text": "Before photo, question 43"
+     "url": "pairs/h087.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 43"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h087_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h087_edited.jpg",
-     "alt_text": "Edited photo, question 43"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h087.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1648,22 +1280,14 @@
      "content": "<p><strong>Question 44 of 100</strong></p><p><strong>Is the area inside box 1 (the glass tower) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h092_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h092_before.jpg",
-     "alt_text": "Before photo, question 44"
+     "url": "pairs/h092.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 44"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h092_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h092_edited.jpg",
-     "alt_text": "Edited photo, question 44"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h092.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1683,22 +1307,14 @@
      "content": "<p><strong>Question 45 of 100</strong></p><p><strong>Compared with the BEFORE, is there more usable walking or staying space, for example through widened pedestrian areas, kerb extensions or a pedestrian-oriented shared-street surface?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h093_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h093_before.jpg",
-     "alt_text": "Before photo, question 45"
+     "url": "pairs/h093.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 45"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h093_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h093_edited.jpg",
-     "alt_text": "Edited photo, question 45"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h093.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1718,22 +1334,14 @@
      "content": "<p><strong>Question 46 of 100</strong></p><p><strong>Are the two-story shop building on the left and the wooded hill behind the buildings still present from approximately the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h097_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h097_before.jpg",
-     "alt_text": "Before photo, question 46"
+     "url": "pairs/h097.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 46"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h097_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h097_edited.jpg",
-     "alt_text": "Edited photo, question 46"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h097.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1753,22 +1361,14 @@
      "content": "<p><strong>Question 47 of 100</strong></p><p><strong>Is the area inside box 2 (the street signs) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h098_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h098_before.jpg",
-     "alt_text": "Before photo, question 47"
+     "url": "pairs/h098.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 47"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h098_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h098_edited.jpg",
-     "alt_text": "Edited photo, question 47"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h098.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1788,22 +1388,14 @@
      "content": "<p><strong>Question 48 of 100</strong></p><p><strong>Compared with the BEFORE, is some of the vehicle-marked boulevard visibly reclaimed as usable pedestrian public space, such as a seating area, pedestrian plaza, wider walking area, or other public amenities?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h099_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h099_before.jpg",
-     "alt_text": "Before photo, question 48"
+     "url": "pairs/h099.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 48"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h099_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h099_edited.jpg",
-     "alt_text": "Edited photo, question 48"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h099.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1823,22 +1415,14 @@
      "content": "<p><strong>Question 49 of 100</strong></p><p><strong>Are the large mossy tree and beige house on the left and the small gray outbuilding beyond the junction unchanged, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h100_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h100_before.jpg",
-     "alt_text": "Before photo, question 49"
+     "url": "pairs/h100.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 49"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h100_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h100_edited.jpg",
-     "alt_text": "Edited photo, question 49"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h100.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1858,22 +1442,14 @@
      "content": "<p><strong>Question 50 of 100</strong></p><p><strong>Compared with the BEFORE, have the east casemate openings been restored as usable architectural bays, for example with repaired portals and suitable door, gate or window elements?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h103_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h103_before.jpg",
-     "alt_text": "Before photo, question 50"
+     "url": "pairs/h103.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 50"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h103_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h103_edited.jpg",
-     "alt_text": "Edited photo, question 50"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h103.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1893,22 +1469,14 @@
      "content": "<p><em>You are halfway through. Take a short break if you like, then continue.</em></p><p><strong>Question 51 of 100</strong></p><p><strong>Is the area inside box 3 (the mature reserve tree) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h108_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h108_before.jpg",
-     "alt_text": "Before photo, question 51"
+     "url": "pairs/h108.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 51"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h108_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h108_edited.jpg",
-     "alt_text": "Edited photo, question 51"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h108.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1928,22 +1496,14 @@
      "content": "<p><strong>Question 52 of 100</strong></p><p><strong>Is the area inside box 4 (the play area fence) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h109_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h109_before.jpg",
-     "alt_text": "Before photo, question 52"
+     "url": "pairs/h109.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 52"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h109_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h109_edited.jpg",
-     "alt_text": "Edited photo, question 52"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h109.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1963,22 +1523,14 @@
      "content": "<p><strong>Question 53 of 100</strong></p><p><strong>Compared with the BEFORE, is there now a visibly continuous, usable walking and cycling passage across the central island at this crossing, such as a shared path, separate paths, or a protected link?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h110_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h110_before.jpg",
-     "alt_text": "Before photo, question 53"
+     "url": "pairs/h110.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 53"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h110_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h110_edited.jpg",
-     "alt_text": "Edited photo, question 53"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h110.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -1998,22 +1550,14 @@
      "content": "<p><strong>Question 54 of 100</strong></p><p><strong>Is the area inside box 6 (the grass bank) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h111_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h111_before.jpg",
-     "alt_text": "Before photo, question 54"
+     "url": "pairs/h111.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 54"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h111_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h111_edited.jpg",
-     "alt_text": "Edited photo, question 54"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h111.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2033,22 +1577,14 @@
      "content": "<p><strong>Question 55 of 100</strong></p><p><strong>Compared with the BEFORE, is there more usable space for shopping access or public social activity, such as clear shopfront approaches, seating areas, or a widened pedestrian promenade?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h113_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h113_before.jpg",
-     "alt_text": "Before photo, question 55"
+     "url": "pairs/h113.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 55"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h113_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h113_edited.jpg",
-     "alt_text": "Edited photo, question 55"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h113.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2068,22 +1604,14 @@
      "content": "<p><strong>Question 56 of 100</strong></p><p><strong>Box 4: Is a slatted natural-wood public bench with a backrest beside the left-frontage planting area?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h114_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h114_before.jpg",
-     "alt_text": "Before photo, question 56"
+     "url": "pairs/h114.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 56"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h114_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h114_edited.jpg",
-     "alt_text": "Edited photo, question 56"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h114.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2103,22 +1631,14 @@
      "content": "<p><strong>Question 57 of 100</strong></p><p><strong>Compared with the BEFORE, is more of the street visibly dedicated to pedestrian movement, for example through a widened footpath, plaza, or other pedestrian-priority area?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h116_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h116_before.jpg",
-     "alt_text": "Before photo, question 57"
+     "url": "pairs/h116.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 57"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h116_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h116_edited.jpg",
-     "alt_text": "Edited photo, question 57"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h116.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2138,22 +1658,14 @@
      "content": "<p><strong>Question 58 of 100</strong></p><p><strong>Box 3: Is a short tapered blue-grey metal bollard standing near the right street curb?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h119_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h119_before.jpg",
-     "alt_text": "Before photo, question 58"
+     "url": "pairs/h119.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 58"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h119_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h119_edited.jpg",
-     "alt_text": "Edited photo, question 58"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h119.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2173,22 +1685,14 @@
      "content": "<p><strong>Question 59 of 100</strong></p><p><strong>Compared with the BEFORE, is there visibly accessible public bicycle provision, such as shared bicycles in docks, a marked bike-rental point, or another clearly identifiable public bicycle station?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h121_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h121_before.jpg",
-     "alt_text": "Before photo, question 59"
+     "url": "pairs/h121.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 59"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h121_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h121_edited.jpg",
-     "alt_text": "Edited photo, question 59"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h121.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2208,22 +1712,14 @@
      "content": "<p><strong>Question 60 of 100</strong></p><p><strong>Box 2: Is the boarded opening in the right brick building replaced with a tall dark-framed glazed doorway reaching the paving?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h123_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h123_before.jpg",
-     "alt_text": "Before photo, question 60"
+     "url": "pairs/h123.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 60"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h123_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h123_edited.jpg",
-     "alt_text": "Edited photo, question 60"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h123.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2243,22 +1739,14 @@
      "content": "<p><strong>Question 61 of 100</strong></p><p><strong>Are the curved glass high-rise at the far left and the pale high-rise cluster behind the left approach still visible, unchanged, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h124_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h124_before.jpg",
-     "alt_text": "Before photo, question 61"
+     "url": "pairs/h124.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 61"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h124_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h124_edited.jpg",
-     "alt_text": "Edited photo, question 61"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h124.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2278,22 +1766,14 @@
      "content": "<p><strong>Question 62 of 100</strong></p><p><strong>Box 1: Is there a narrow light-grey footpath running across the added lawn in front of the red-brick building?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h129_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h129_before.jpg",
-     "alt_text": "Before photo, question 62"
+     "url": "pairs/h129.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 62"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h129_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h129_edited.jpg",
-     "alt_text": "Edited photo, question 62"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h129.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2313,22 +1793,14 @@
      "content": "<p><strong>Question 63 of 100</strong></p><p><strong>Is the area inside box 1 (the right concrete facade) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h131_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h131_before.jpg",
-     "alt_text": "Before photo, question 63"
+     "url": "pairs/h131.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 63"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h131_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h131_edited.jpg",
-     "alt_text": "Edited photo, question 63"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h131.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2348,22 +1820,14 @@
      "content": "<p><strong>Question 64 of 100</strong></p><p><strong>Are the tall red apartment block on the far left and the narrow red tower in the middle background still present, from the same street viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h133_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h133_before.jpg",
-     "alt_text": "Before photo, question 64"
+     "url": "pairs/h133.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 64"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h133_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h133_edited.jpg",
-     "alt_text": "Edited photo, question 64"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h133.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2383,22 +1847,14 @@
      "content": "<p><strong>Question 65 of 100</strong></p><p><strong>Box 2: Does the bed around that oak contain low green foliage and multicolored flowers?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h135_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h135_before.jpg",
-     "alt_text": "Before photo, question 65"
+     "url": "pairs/h135.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 65"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h135_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h135_edited.jpg",
-     "alt_text": "Edited photo, question 65"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h135.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2418,22 +1874,14 @@
      "content": "<p><strong>Question 66 of 100</strong></p><p><strong>Compared with the BEFORE, has the pedestrian bridge walkway received visibly renewed surfacing, such as a fresh continuous finish, replacement paving, or repaired/relaid paving?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h137_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h137_before.jpg",
-     "alt_text": "Before photo, question 66"
+     "url": "pairs/h137.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 66"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h137_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h137_edited.jpg",
-     "alt_text": "Edited photo, question 66"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h137.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2453,22 +1901,14 @@
      "content": "<p><strong>Question 67 of 100</strong></p><p><strong>Compared with the BEFORE, is part of the public walking surface visibly renewed with more cohesive paving, for example consistent slabs, setts, or another finished pedestrian surface?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h139_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h139_before.jpg",
-     "alt_text": "Before photo, question 67"
+     "url": "pairs/h139.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 67"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h139_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h139_edited.jpg",
-     "alt_text": "Edited photo, question 67"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h139.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2488,22 +1928,14 @@
      "content": "<p><strong>Question 68 of 100</strong></p><p><strong>Are the long parallel treatment basins on the far left and the circular clarifier tanks in the lower-left still present, unchanged, from the same aerial viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h141_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h141_before.jpg",
-     "alt_text": "Before photo, question 68"
+     "url": "pairs/h141.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 68"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h141_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h141_edited.jpg",
-     "alt_text": "Edited photo, question 68"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h141.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2523,22 +1955,14 @@
      "content": "<p><strong>Question 69 of 100</strong></p><p><strong>Box 1: Is a low concrete planter positioned at the far-left foreground edge?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h144_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h144_before.jpg",
-     "alt_text": "Before photo, question 69"
+     "url": "pairs/h144.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 69"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h144_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h144_edited.jpg",
-     "alt_text": "Edited photo, question 69"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h144.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2558,22 +1982,14 @@
      "content": "<p><strong>Question 70 of 100</strong></p><p><strong>Compared with the BEFORE, are added public gathering and landscaped areas positioned outside building entrances and remaining vehicle travel lanes?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h146_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h146_before.jpg",
-     "alt_text": "Before photo, question 70"
+     "url": "pairs/h146.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 70"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h146_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h146_edited.jpg",
-     "alt_text": "Edited photo, question 70"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h146.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2593,22 +2009,14 @@
      "content": "<p><strong>Question 71 of 100</strong></p><p><strong>Box 2: Has the blue arch on the central upper block been replaced by tall rectangular dark-glazed window bays?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h147_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h147_before.jpg",
-     "alt_text": "Before photo, question 71"
+     "url": "pairs/h147.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 71"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h147_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h147_edited.jpg",
-     "alt_text": "Edited photo, question 71"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h147.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2628,22 +2036,14 @@
      "content": "<p><strong>Question 72 of 100</strong></p><p><strong>Box 1: Has the open asphalt in front of the left shops become a broad light grey-beige block-paved forecourt beside a darker textured paved road?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h149_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h149_before.jpg",
-     "alt_text": "Before photo, question 72"
+     "url": "pairs/h149.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 72"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h149_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h149_edited.jpg",
-     "alt_text": "Edited photo, question 72"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h149.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2663,22 +2063,14 @@
      "content": "<p><strong>Question 73 of 100</strong></p><p><strong>Is the area inside box 4 (the mature shade tree) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h150_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h150_before.jpg",
-     "alt_text": "Before photo, question 73"
+     "url": "pairs/h150.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 73"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h150_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h150_edited.jpg",
-     "alt_text": "Edited photo, question 73"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h150.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2698,22 +2090,14 @@
      "content": "<p><strong>Question 74 of 100</strong></p><p><strong>Is the area inside box 3 (the bus shelter unchanged) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h154_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h154_before.jpg",
-     "alt_text": "Before photo, question 74"
+     "url": "pairs/h154.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 74"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h154_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h154_edited.jpg",
-     "alt_text": "Edited photo, question 74"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h154.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2733,22 +2117,14 @@
      "content": "<p><strong>Question 75 of 100</strong></p><p><strong>Are the glass-fronted building on the left, the tall dark high-rise in the centre, and the large tree on the right unchanged from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h155_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h155_before.jpg",
-     "alt_text": "Before photo, question 75"
+     "url": "pairs/h155.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 75"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h155_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h155_edited.jpg",
-     "alt_text": "Edited photo, question 75"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h155.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2768,22 +2144,14 @@
      "content": "<p><strong>Question 76 of 100</strong></p><p><strong>Are the tall background towers and the multi-storey brick building on the right still present and recognizable from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h157_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h157_before.jpg",
-     "alt_text": "Before photo, question 76"
+     "url": "pairs/h157.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 76"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h157_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h157_edited.jpg",
-     "alt_text": "Edited photo, question 76"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h157.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2803,22 +2171,14 @@
      "content": "<p><strong>Question 77 of 100</strong></p><p><strong>Are the brick hotel on the left, the ornate towered building in the distance and the large white hotel on the right still present, unchanged, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h159_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h159_before.jpg",
-     "alt_text": "Before photo, question 77"
+     "url": "pairs/h159.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 77"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h159_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h159_edited.jpg",
-     "alt_text": "Edited photo, question 77"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h159.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2838,22 +2198,14 @@
      "content": "<p><strong>Question 78 of 100</strong></p><p><strong>Box 2: Does the lower-right foreground of the lane have a large white bicycle symbol?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h161_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h161_before.jpg",
-     "alt_text": "Before photo, question 78"
+     "url": "pairs/h161.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 78"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h161_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h161_edited.jpg",
-     "alt_text": "Edited photo, question 78"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h161.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2873,22 +2225,14 @@
      "content": "<p><strong>Question 79 of 100</strong></p><p><strong>Is the area inside box 3 (the bank frontage sign) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h162_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h162_before.jpg",
-     "alt_text": "Before photo, question 79"
+     "url": "pairs/h162.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 79"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h162_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h162_edited.jpg",
-     "alt_text": "Edited photo, question 79"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h162.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2908,22 +2252,14 @@
      "content": "<p><strong>Question 80 of 100</strong></p><p><strong>Compared with the BEFORE, has the street been redesigned to give pedestrians visibly more comfortable or continuous space, such as a widened walkway, a level shared street, or a pedestrian-only area?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h164_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h164_before.jpg",
-     "alt_text": "Before photo, question 80"
+     "url": "pairs/h164.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 80"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h164_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h164_edited.jpg",
-     "alt_text": "Edited photo, question 80"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h164.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2943,22 +2279,14 @@
      "content": "<p><strong>Question 81 of 100</strong></p><p><strong>Is the area inside box 2 (the right walkway) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h165_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h165_before.jpg",
-     "alt_text": "Before photo, question 81"
+     "url": "pairs/h165.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 81"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h165_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h165_edited.jpg",
-     "alt_text": "Edited photo, question 81"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h165.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -2978,22 +2306,14 @@
      "content": "<p><strong>Question 82 of 100</strong></p><p><strong>Is the area inside box 1 (the historic sculpture) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h166_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h166_before.jpg",
-     "alt_text": "Before photo, question 82"
+     "url": "pairs/h166.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 82"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h166_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h166_edited.jpg",
-     "alt_text": "Edited photo, question 82"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h166.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3013,22 +2333,14 @@
      "content": "<p><strong>Question 83 of 100</strong></p><p><strong>Are the mature overarching trees on the left and the tall white building across the road still present from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h168_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h168_before.jpg",
-     "alt_text": "Before photo, question 83"
+     "url": "pairs/h168.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 83"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h168_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h168_edited.jpg",
-     "alt_text": "Edited photo, question 83"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h168.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3048,22 +2360,14 @@
      "content": "<p><strong>Question 84 of 100</strong></p><p><strong>Compared with the BEFORE, does the rebuilt bank show erosion-resistant support, such as embedded stone, stable rockwork or reinforced planted grading, instead of bare aging concrete panels?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h171_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h171_before.jpg",
-     "alt_text": "Before photo, question 84"
+     "url": "pairs/h171.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 84"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h171_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h171_edited.jpg",
-     "alt_text": "Edited photo, question 84"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h171.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3083,22 +2387,14 @@
      "content": "<p><strong>Question 85 of 100</strong></p><p><strong>Compared with the BEFORE, has the public realm gained a more coherent, visibly renewed historic character—for example through sympathetic paving, traditional street furniture, or restored original details?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h173_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h173_before.jpg",
-     "alt_text": "Before photo, question 85"
+     "url": "pairs/h173.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 85"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h173_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h173_edited.jpg",
-     "alt_text": "Edited photo, question 85"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h173.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3118,22 +2414,14 @@
      "content": "<p><strong>Question 86 of 100</strong></p><p><strong>Are the upper red-brick facade of the corner building at the left edge and the curved streetlight above the roadway still visible, unchanged, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h174_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h174_before.jpg",
-     "alt_text": "Before photo, question 86"
+     "url": "pairs/h174.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 86"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h174_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h174_edited.jpg",
-     "alt_text": "Edited photo, question 86"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h174.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3153,22 +2441,14 @@
      "content": "<p><strong>Question 87 of 100</strong></p><p><strong>Are the row of low-rise houses on the left and the stone bell tower in the distance still present, unchanged, from the same viewpoint?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h175_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h175_before.jpg",
-     "alt_text": "Before photo, question 87"
+     "url": "pairs/h175.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 87"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h175_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h175_edited.jpg",
-     "alt_text": "Edited photo, question 87"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h175.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3188,22 +2468,14 @@
      "content": "<p><strong>Question 88 of 100</strong></p><p><strong>Box 2: Is a row of about six round planters arranged across the middle of the forecourt?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h176_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h176_before.jpg",
-     "alt_text": "Before photo, question 88"
+     "url": "pairs/h176.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 88"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h176_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h176_edited.jpg",
-     "alt_text": "Edited photo, question 88"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h176.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3223,22 +2495,14 @@
      "content": "<p><strong>Question 89 of 100</strong></p><p><strong>Compared with the BEFORE, is there a clearly identifiable, continuous space for cycling along the visible street, such as a marked cycle lane, protected track, or shared-use path?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h178_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h178_before.jpg",
-     "alt_text": "Before photo, question 89"
+     "url": "pairs/h178.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 89"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h178_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h178_edited.jpg",
-     "alt_text": "Edited photo, question 89"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h178.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3258,22 +2522,14 @@
      "content": "<p><strong>Question 90 of 100</strong></p><p><strong>Box 1: Are short bright-green bicycle crossing blocks painted directly alongside the new white crossing bars?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h179_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h179_before.jpg",
-     "alt_text": "Before photo, question 90"
+     "url": "pairs/h179.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 90"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h179_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h179_edited.jpg",
-     "alt_text": "Edited photo, question 90"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h179.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3293,22 +2549,14 @@
      "content": "<p><strong>Question 91 of 100</strong></p><p><strong>Box 1: Is the red rectangular metal frame replaced by a substantial log-post climbing structure with a suspended timber-and-rope bridge?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h180_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h180_before.jpg",
-     "alt_text": "Before photo, question 91"
+     "url": "pairs/h180.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 91"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h180_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h180_edited.jpg",
-     "alt_text": "Edited photo, question 91"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h180.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3328,22 +2576,14 @@
      "content": "<p><strong>Question 92 of 100</strong></p><p><strong>Box 2: Are its slats warm reddish-brown timber?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h182_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h182_before.jpg",
-     "alt_text": "Before photo, question 92"
+     "url": "pairs/h182.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 92"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h182_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h182_edited.jpg",
-     "alt_text": "Edited photo, question 92"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h182.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3363,22 +2603,14 @@
      "content": "<p><strong>Question 93 of 100</strong></p><p><strong>Is the area inside box 4 (the monument bollards) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h188_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h188_before.jpg",
-     "alt_text": "Before photo, question 93"
+     "url": "pairs/h188.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 93"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h188_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h188_edited.jpg",
-     "alt_text": "Edited photo, question 93"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h188.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3398,22 +2630,14 @@
      "content": "<p><strong>Question 94 of 100</strong></p><p><strong>Box 1: Do the lower stairs have light-grey tiled treads and risers with parallel grooved bands at their leading edges?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h189_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h189_before.jpg",
-     "alt_text": "Before photo, question 94"
+     "url": "pairs/h189.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 94"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h189_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h189_edited.jpg",
-     "alt_text": "Edited photo, question 94"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h189.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3433,22 +2657,14 @@
      "content": "<p><strong>Question 95 of 100</strong></p><p><strong>Is the area inside box 6 (the boundary fence) still the same as in the BEFORE photo, with no physical change?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h190_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h190_before.jpg",
-     "alt_text": "Before photo, question 95"
+     "url": "pairs/h190.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 95"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h190_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h190_edited.jpg",
-     "alt_text": "Edited photo, question 95"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h190.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3468,22 +2684,14 @@
      "content": "<p><strong>Question 96 of 100</strong></p><p><strong>Compared with the BEFORE, does the bridge have a visible step-free access solution, such as a lift structure or a gently sloping ramp connected to ground level?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h191_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h191_before.jpg",
-     "alt_text": "Before photo, question 96"
+     "url": "pairs/h191.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 96"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h191_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h191_edited.jpg",
-     "alt_text": "Edited photo, question 96"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h191.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3503,22 +2711,14 @@
      "content": "<p><strong>Question 97 of 100</strong></p><p><strong>Compared with the BEFORE, does the Point Grey Road approach west of Macdonald Street gain a clearly designated cycling space, such as painted cycle markings, a marked lane, a protected track or a shared path?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h193_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h193_before.jpg",
-     "alt_text": "Before photo, question 97"
+     "url": "pairs/h193.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 97"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h193_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h193_edited.jpg",
-     "alt_text": "Edited photo, question 97"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h193.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3538,22 +2738,14 @@
      "content": "<p><strong>Question 98 of 100</strong></p><p><strong>Compared with the BEFORE, is there a newly enlarged or defined walking connection through the junction, such as a wider pedestrian island, a dedicated walkway, or an expanded footway?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h195_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h195_before.jpg",
-     "alt_text": "Before photo, question 98"
+     "url": "pairs/h195.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 98"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h195_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h195_edited.jpg",
-     "alt_text": "Edited photo, question 98"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h195.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3573,22 +2765,14 @@
      "content": "<p><strong>Question 99 of 100</strong></p><p><strong>Box 2: Are small dark round openings visible in the light concrete gutter strip in the near foreground?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h197_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h197_before.jpg",
-     "alt_text": "Before photo, question 99"
+     "url": "pairs/h197.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 99"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h197_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h197_edited.jpg",
-     "alt_text": "Edited photo, question 99"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h197.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
@@ -3608,22 +2792,14 @@
      "content": "<p><strong>Question 100 of 100</strong></p><p><strong>Are the two-story row of shops with upper windows along the left side and the distant rectangular high-rise still present in the same uphill street view?</strong></p>"
     },
     {
-     "type": "rich_text",
-     "content": "<p><strong>BEFORE</strong> · <a href=\"{BASE}images/h198_before.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
      "type": "image",
-     "url": "images/h198_before.jpg",
-     "alt_text": "Before photo, question 100"
+     "url": "pairs/h198.jpg",
+     "alt_text": "BEFORE and EDITED photos, question 100"
     },
     {
      "type": "rich_text",
-     "content": "<p><strong>EDITED</strong> · <a href=\"{BASE}images/h198_edited.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">open full size</a></p>"
-    },
-    {
-     "type": "image",
-     "url": "images/h198_edited.jpg",
-     "alt_text": "Edited photo, question 100"
+     "link": true,
+     "content": "<p><a href=\"{BASE}pairs/h198.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Open the photos full size</a> (opens in a new tab)</p>"
     },
     {
      "type": "multiple_choice",
